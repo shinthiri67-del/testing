@@ -1,0 +1,24 @@
+/* hero section */
+.hero {
+  background-image: url("../images/hero-bg.avif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 93vh;
+}
+
+/* featured coffees */
+.coffee-card {
+  border-radius: 10px;
+}
+.coffee-card img {
+  border-radius: 5px 5px 0 0;
+}
+
+/* google map */
+.map {
+  border: 0;
+  width: 100%;
+  height: 350px;
+  border-radius: 8px;
+}

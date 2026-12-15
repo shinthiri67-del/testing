@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean Boutique</title>
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <!-- fontawesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- navigation -->
+    <nav class="navbar md:navbar-expand bg-subtle-primary fg-2 sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Bean Boutique</a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                data-bs-target="#navbarTopDrawer" aria-controls="navbarTopDrawer" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-top" id="navbarTopDrawer" aria-labelledby="navbarTopDrawerLabel">
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="navbarTopDrawerLabel">Bean Boutique</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+                <div class="drawer-body">
+                    <ul class="navbar-nav md:ms-auto mb-2 md:mb-0">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="coffee.html">Coffee</a></li>
+                        <li class="nav-item"><a class="nav-link" href="equipments.html">Equipments</a></li>
+                        <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+                        <li class="nav-item"><a class="nav-link" href="subscription.html">Subscription</a></li>
+                        <li class="nav-item"><a class="nav-link" href="cart.html"><i
+                                    class="fa-solid fa-cart-shopping mt-1"></i></a></li>
+                        <!-- language switcher -->
+                        <li class="nav-item d-flex align-items-center ms-md-2">
+                            <div class="gtranslate_wrapper"></div>
+                        </li>
+                    </ul>
+                </div>
+            </dialog>
+        </div>
+    </nav>
+
+    <!-- hero section -->
+    <section class="container-fluid hero d-flex justify-content-center align-items-center">
+        <div class="space-y-6">
+            <div>
+                <span class="text-xl fg-emphasis-primary">Lorem ipsum dolor sit amet.</span>
+            </div>
+            <div>
+                <span class="text-lg fg-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga nulla mollitia sint
+                    repellat recusandae
+                    beatae.</span>
+            </div>
+            <div class="space-x-3">
+                <a class="btn-subtle theme-primary" href="coffee.html">Coffee Selection</a>
+                <a class="btn-subtle theme-success" href="events.html">Events</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- featured coffees -->
+    <section class="container my-12">
+        <div class="space-y-3">
+            <div>
+                <span class="text-xl fg-emphasis-primary">Featured Coffees</span>
+            </div>
+            <div
+                class="d-flex md:justify-content-between align-items-start md:align-items-center flex-column md:flex-row space-y-3 md:space-y-0">
+                <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit, rerum?</span>
+                <a class="btn-text theme-success" href="coffee.html">Coffee Selection<i
+                        class="fa-solid fa-circle-arrow-right ms-1"></i></a>
+            </div>
+        </div>
+        <div class="row mt-3">
+            <!-- 1st coffee -->
+            <div class="col-12 md:col-6 lg:col-4 bg-1 coffee-card mt-6">
+                <div>
+                    <img class="img-fluid" src="images/cappuccino.jpg" alt="Cappuccino Photo">
+                </div>
+                <div class="p-4">
+                    <div class="space-y-3 my-3 p-4">
+                        <div>
+                            <span>
+                                <i class="fa-solid fa-star fg-warning"></i>
+                                <i class="fa-solid fa-star fg-warning"></i>
+                                <i class="fa-solid fa-star fg-warning"></i>
+                                <i class="fa-solid fa-star fg-warning"></i>
+                                <i class="fa-regular fa-star fg-warning"></i>
+                            </span>
+                            <span class="text-sm fg-2">(14)</span>
+                        </div>
+                        <div>
+                            <span class="text-lg">Lorem ipsum dolor sit amet.</span>
+                        </div>
+                        <div>
+                            <span class="text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi fugiat,
+                                quas beatae nam
+                                reiciendis obcaecati magni eos error vel unde.</span>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="d-flex justify-content-between align-items-center px-4 mb-4">
+                        <span class="fg-emphasis-primary text-lg">12000 MMK</span>
+                        <span><a href="cart.html" class="btn-subtle theme-success"><i
+                                    class="fa-solid fa-cart-shopping"></i></a></span>
+                    </div>
+                </div>
+            </div>
+            <!-- 2nd coffee -->
+            <div class="col-12 md:col-6 lg:col-4 bg-1 coffee-card mt-6">
+                <div>
+                    <img class="img-fluid" src="images/cappuccino.jpg" alt="Cappuccino Photo">
+                </div>
+                <div class="p-4">
+                    <div class="space-y-3 my-3 p-4">
+                        <div>
+                            <span>
+                                <i class="fa-solid fa-star fg-warning"></i>
+                                <i class="fa-solid fa-star fg-warning"></i>
+                                <i class="fa-solid fa-star fg-warning"></i>
+                                <i class="fa-solid fa-star fg-warning"></i>
+                                <i class="fa-regular fa-star fg-warning"></i>
+                            </span>
+                            <span class="text-sm fg-2">(14)</span>
+                        </div>
+                        <div>
+                            <span class="text-lg">Lorem ipsum dolor sit amet.</span>
+                        </div>
+                        <div>
+                            <span class="text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi fugiat,
+                                quas beatae
+                                nam
+                                reiciendis obcaecati magni eos error vel unde.</span>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="d-flex justify-content-between align-items-center px-4 mb-4">
+                        <span class="fg-emphasis-primary text-lg">12000 MMK</span>
+                        <span><a href="cart.html" class="btn-subtle theme-success"><i
+                                    class="fa-solid fa-cart-shopping"></i></a></span>
+                    </div>
+                </div>
+            </div>
+            <!-- 3rd coffee -->
+            <div class="col-12 md:col-6 lg:col-4 bg-1 coffee-card mt-6">
+                <div>
+                    <img class="img-fluid" src="images/cappuccino.jpg" alt="Cappuccino Photo">
+                </div>
+                <div class="p-4">
+                    <div class="space-y-3 my-3 p-4">
+                        <div>
+                            <span>
+                                <i class="fa-solid fa-star fg-warning"></i>
+                                <i class="fa-solid fa-star fg-warning"></i>
+                                <i class="fa-solid fa-star fg-warning"></i>
+                                <i class="fa-solid fa-star fg-warning"></i>
+                                <i class="fa-regular fa-star fg-warning"></i>
+                            </span>
+                            <span class="text-sm fg-2">(14)</span>
+                        </div>
+                        <div>
+                            <span class="text-lg">Lorem ipsum dolor sit amet.</span>
+                        </div>
+                        <div>
+                            <span class="text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi fugiat,
+                                quas beatae
+                                nam
+                                reiciendis obcaecati magni eos error vel unde.</span>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="d-flex justify-content-between align-items-center px-4 mb-4">
+                        <span class="fg-emphasis-primary text-lg">12000 MMK</span>
+                        <span><a href="cart.html" class="btn-subtle theme-success"><i
+                                    class="fa-solid fa-cart-shopping"></i></a></span>
+                    </div>
+                </div>
+            </div>
+            <!-- 4th coffee -->
+            <div class="col-12 md:col-6 lg:col-4 bg-1 coffee-card mt-6">
+                <div>
+                    <img class="img-fluid" src="images/cappuccino.jpg" alt="Cappuccino Photo">
+                </div>
+                <div class="p-4">
+                    <div class="space-y-3 my-3 p-4">
+                        <div>
+                            <span>
+                                <i class="fa-solid fa-star fg-warning"></i>
+                                <i class="fa-solid fa-star fg-warning"></i>
+                                <i class="fa-solid fa-star fg-warning"></i>
+                                <i class="fa-solid fa-star fg-warning"></i>
+                                <i class="fa-regular fa-star fg-warning"></i>
+                            </span>
+                            <span class="text-sm fg-2">(14)</span>
+                        </div>
+                        <div>
+                            <span class="text-lg">Lorem ipsum dolor sit amet.</span>
+                        </div>
+                        <div>
+                            <span class="text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi fugiat,
+                                quas beatae
+                                nam
+                                reiciendis obcaecati magni eos error vel unde.</span>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="d-flex justify-content-between align-items-center px-4 mb-4">
+                        <span class="fg-emphasis-primary text-lg">12000 MMK</span>
+                        <span><a href="cart.html" class="btn-subtle theme-success"><i
+                                    class="fa-solid fa-cart-shopping"></i></a></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- map integration -->
+    <section class="container my-12">
+        <div class="row">
+            <div class="col-12">
+                <!-- replace with embed code from google maps-->
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d699.742583153818!2d96.13496250865818!3d16.808678852682537!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c1eb9b61c393d7%3A0xafbef56407ef91f!2sKMD%20College%20(Myae%20Ni%20Gone-Mahar%20Myine%20Campus)!5e1!3m2!1sen!2smm!4v1796869801429!5m2!1sen!2smm"
+                    class="map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                    title="Bean Boutique Location Map">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- footer -->
+    <footer class="container-fluid bg-subtle-primary px-10 py-6">
+        <div class="row">
+            <div class="col-12 md:col-4 my-6 space-y-4">
+                <div>
+                    <span class="text-lg">Bean <span class="fg-emphasis-warning">Boutique</span></span>
+                </div>
+                <div>
+                    <span class="text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae rerum,
+                        optio autem natus eaque perspiciatis accusantium quam quis ipsa distinctio.</span>
+                </div>
+                <div class="space-x-4">
+                    <a class="fg-2 text-lg" href=""><i class="fa-brands fa-facebook"></i></a>
+                    <a class="fg-2 text-lg" href=""><i class="fa-brands fa-instagram"></i></a>
+                    <a class="fg-2 text-lg" href=""><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="col-12 md:col-4 my-6">
+                <div class="md:d-flex md:align-items-center md:flex-column">
+                    <div class="mb-6 md:ms-8">
+                        <span class="text-lg fg-emphasis-primary">Quick Navigation</span>
+                    </div>
+                    <div class="d-flex flex-column space-y-3">
+                        <a class="fg-2 text-decoration-none" href="coffee.html">Coffee Selection</a>
+                        <a class="fg-2 text-decoration-none" href="equipments.html">Equipments</a>
+                        <a class="fg-2 text-decoration-none" href="events.html">Events</a>
+                        <a class="fg-2 text-decoration-none" href="subscription.html">Subscription</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-12 md:col-4 my-6">
+                <div class="md:d-flex md:flex-column">
+                    <div class="mb-6">
+                        <span class="text-lg fg-emphasis-primary">Get In Touch</span>
+                    </div>
+                    <div class="d-flex flex-column space-y-4">
+                        <span class="text-sm fg-2"><i class="fa-solid fa-location-dot me-1"></i>Lorem ipsum dolor sit
+                            amet consectetur adipisicing.</span>
+                        <span class="text-sm fg-2"><i class="fa-solid fa-phone me-1"></i>09987654321</span>
+                        <span class="text-sm fg-2"><i class="fa-solid fa-envelope me-1"></i>someone@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr>
+        <div class="md:d-flex md:justify-content-between md:align-items-center fg-2 text-sm p-4 space-y-4 md:space-y-0">
+            <div>© 2026 Bean Boutique Co., Ltd. All rights reserved.</div>
+            <div>Lorem ipsum dolor sit amet.</div>
+        </div>
+    </footer>
+
+    <!-- bootstrap js -->
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script>
+        window.gtranslateSettings = {
+            default_language: "en",
+            languages: ["en", "my", "zh-CN", "ja", "th"],
+            wrapper_selector: ".gtranslate_wrapper",
+            flag_size: 24,
+            flag_style: "3d"
+        };
+    </script>
+    <script src="https://cdn.gtranslate.net/widgets/latest/dropdown.js" defer></script>
+</body>
+
+</html>
